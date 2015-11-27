@@ -1,3 +1,5 @@
+# RDFJS Representation Task Force
+
 ## Purpose
 - Design a JavaScript-idiomatic representation of IRIs/literals/triples/quads that is interchangeable across implementations
 - Define specifications for parsers, serializers and low-level libraries that operate on triple level
