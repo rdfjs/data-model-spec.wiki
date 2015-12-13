@@ -28,8 +28,13 @@ The list of requirements should distinguish between features implemented in the 
   - constructor/factory to create nodes, triples and quads with setters and getters support
 - internal representation can be different to the low level API
 
+## RDF 1.1
+* Docs: Concepts: http://www.w3.org/TR/rdf11-concepts/
+
 ## RDF Interfaces
-[Source](http://www.w3.org/TR/rdf-interfaces/)
+* Standard: http://www.w3.org/TR/rdf-interfaces/
+
+
 
 ### Ideas
 
@@ -247,17 +252,17 @@ property names and values enumerations used in internal representation of triple
 
 ### subject, predicate, object
 
-rdf-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSON
-------------- | ------------- | ------------- | -----------------
-interfaceName  | type | termType | type
-nominalValue  | value | value/uri/id | value
-language  | language | lang | lang
-datatype | datatype | datatype | datatype
+RDF 1.1 | RDF-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSON
+--------| --------------- | --------- | --------- | -----------------------------
+*distinct* RDF Term "kinds" [[1](http://www.w3.org/TR/rdf11-concepts/#data-model)], "types"  [[2](http://www.w3.org/TR/rdf11-concepts/#dfn-rdf-term)] | interfaceName  | type | termType | type
+[literal value](http://www.w3.org/TR/rdf11-concepts/#dfn-literal-value) | nominalValue  | value | value/uri/id | value
+[language tag](http://www.w3.org/TR/rdf11-concepts/#dfn-language-tagged-string) | language  | language | lang | lang
+[datatype IRI(s)](http://www.w3.org/TR/rdf11-concepts/#dfn-datatype) | datatype | datatype | datatype | datatype
 
 ### node types
 
-rdf-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSON
-------------- | ------------- | ------------- | -----------------
-NamedNode  | IRI  | Symbol (symbol) | uri
-BlankNode  | blank node | BlankNode (bnode) | bnode
-Literal  | literal | Literal (literal) | literal
+RDF 1.1 | RDF-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSON
+------- | --------------- | --------- | --------- | -----------------------------
+[IRI](http://www.w3.org/TR/rdf11-concepts/#section-IRIs) | NamedNode  | IRI  | Symbol (symbol) | uri
+[Blank node](http://www.w3.org/TR/rdf11-concepts/#section-blank-nodes) | BlankNode  | blank node | BlankNode (bnode) | bnode
+[Literal](http://www.w3.org/TR/rdf11-concepts/#section-Graph-Literal) | Literal  | literal | Literal (literal) | literal
