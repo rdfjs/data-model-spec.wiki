@@ -266,3 +266,7 @@ RDF 1.1 | RDF-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSO
 [IRI](http://www.w3.org/TR/rdf11-concepts/#section-IRIs) | NamedNode  | IRI  | Symbol (symbol) | uri
 [Blank node](http://www.w3.org/TR/rdf11-concepts/#section-blank-nodes) | BlankNode  | blank node | BlankNode (bnode) | bnode
 [Literal](http://www.w3.org/TR/rdf11-concepts/#section-Graph-Literal) | Literal  | literal | Literal (literal) | literal
+
+# See Also
+
+* http://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries
