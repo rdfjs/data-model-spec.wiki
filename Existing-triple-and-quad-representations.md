@@ -187,6 +187,9 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
 ```
 
 ### rdflib.js
+* Src: https://github.com/linkeddata/rdflib.js/blob/master/term.coffee
+
+
 ```js
     Statement {
         subject: BlankNode, 
