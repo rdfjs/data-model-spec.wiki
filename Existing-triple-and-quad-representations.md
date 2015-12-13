@@ -256,7 +256,7 @@ RDF 1.1 | RDF-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSO
 --------| --------------- | --------- | --------- | -----------------------------
 *distinct* RDF Term "kinds" [[1](http://www.w3.org/TR/rdf11-concepts/#data-model)], "types"  [[2](http://www.w3.org/TR/rdf11-concepts/#dfn-rdf-term)] | interfaceName  | type | termType | type
 [literal value](http://www.w3.org/TR/rdf11-concepts/#dfn-literal-value) | nominalValue  | value | value/uri/id | value
-[language tag](http://www.w3.org/TR/rdf11-concepts/#dfn-language-tagged-string) | language  | language | lang | lang
+[language tag](http://www.w3.org/TR/rdf11-concepts/#dfn-language-tagged-string) | language  | language | lang | xml:lang
 [datatype IRI(s)](http://www.w3.org/TR/rdf11-concepts/#dfn-datatype) | datatype | datatype | datatype | datatype
 
 ### node types
