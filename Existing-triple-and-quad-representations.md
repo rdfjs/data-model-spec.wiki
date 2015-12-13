@@ -217,23 +217,44 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
     }
 ```
 
+## SPARQL 1.1 Query Results JSON
+From http://www.w3.org/TR/sparql11-results-json/#example :
+
+```json
+   "results": {
+       "bindings": [
+               {
+                   "x" :    { "type": "bnode", "value": "r1" },
+                   "hpage": { "type": "uri", "value": "http://work.example.org/alice/" },
+                   "name" : { "type": "literal", "value": "Alice" } ,
+		   "mbox" : { "type": "literal", "value": "" } ,
+                   "blurb": {
+                     "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral",
+                     "type": "literal",
+                     "value": "<p xmlns=\"http://www.w3.org/1999/xhtml\">My name is <b>alice</b></p>"
+                   },
+                   "friend" : { "type": "bnode", "value": "r2" }
+               },
+   ]} }
+```
+
 ## Comparison
 
-property names and values enumerations used in internal representation of triples/quads in rdf-interfaces, jsonld.js, rdflib.js
+property names and values enumerations used in internal representation of triples/quads in rdf-interfaces, jsonld.js, rdflib.js, SPARQL 1.1 Query Results JSON
 
 ### subject, predicate, object
 
-rdf-interfaces  | jsonld.js | rdflib.js
-------------- | ------------- | -------------
-interfaceName  | type |
-nominalValue  | value | value/uri/id
-language  | language | lang
-datatype | datatype | datatype
+rdf-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSON
+------------- | ------------- | ------------- | -----------------
+interfaceName  | type | termType | type
+nominalValue  | value | value/uri/id | value
+language  | language | lang | lang
+datatype | datatype | datatype | datatype
 
 ### node types
 
-rdf-interfaces  | jsonld.js | rdflib.js
-------------- | ------------- | -------------
-NamedNode  | IRI  | Symbol
-BlankNode  | blank node | BlankNode
-Literal  | literal |
+rdf-interfaces  | jsonld.js | rdflib.js | SPARQL 1.1 Query Results JSON
+------------- | ------------- | ------------- | -----------------
+NamedNode  | IRI  | Symbol (symbol) | uri
+BlankNode  | blank node | BlankNode (bnode) | bnode
+Literal  | literal | Literal (literal) | literal
