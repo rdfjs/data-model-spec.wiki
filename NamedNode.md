@@ -24,6 +24,12 @@ that’s how i think of these things
 
 ## See also
 
+https://lists.w3.org/Archives/Public/public-data-shapes-wg/2014Dec/0274.html
+```ttl
+ex:two rdf:type xsd:Integer .
+ex:two ex:prime xsd:true .
+```
+
 https://www.w3.org/TR/rdf-schema/#ch_value
 ```ttl
 <http://www.example.com/2002/04/products#item10245>
