@@ -22,6 +22,16 @@ that’s how i think of these things
 
 &mdash; https://gitter.im/rdfjs/public?at=56d6264806ba9a282a285667
 
+> Niklas:
+* what does this API represent? The "bottom level" representation, as in: The graph composed of nodes connected with edges, *represented* by triples of id:s (IRIs or node IDs or Literals)?
+* if the node is the vertex (https://en.wikipedia.org/wiki/Vertex_(graph_theory)) it cannot be the edge (predicate)? (That would also be in favour of renaming BlankNode to BlankNodeID I guess)
+* also consider https://www.w3.org/TR/json-ld/#data-model
+* considering differences between:
+ * Triple(subject=IRI, predicate=IRI, object=BNodeID)
+ * Edge(from=Node(label=subjectIRI), label=predicateIRI, to=Node(label=BNodeID))
+ * Resource(id=IRI)r.getObjects(predicate=IRI) == [Resource(id=BNodeID)]
+&mdash; https://etherpad.wikimedia.org/p/rdfjs
+
 ## See also
 
 https://lists.w3.org/Archives/Public/public-data-shapes-wg/2014Dec/0274.html
