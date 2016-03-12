@@ -21,3 +21,14 @@ x’s value is 4.141
 that’s how i think of these things
 
 &mdash; https://gitter.im/rdfjs/public?at=56d6264806ba9a282a285667
+
+## See also
+
+https://www.w3.org/TR/rdf-schema/#ch_value
+```ttl
+<http://www.example.com/2002/04/products#item10245>
+    <http://www.example.org/terms/weight> [
+       rdf:value 2.4 ;
+       <http://www.example.org/terms/units> <http://www.example.org/units/kilograms>
+       ] .
+```
