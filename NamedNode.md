@@ -34,6 +34,16 @@ that’s how i think of these things
 
 ## See also
 
+https://www.w3.org/TR/2012/REC-owl2-primer-20121211/#Entity_Declarations
+```ttl
+ :John    rdf:type owl:NamedIndividual .
+ :Person  rdf:type owl:Class .
+ :hasWife rdf:type owl:ObjectProperty .
+ :hasAge  rdf:type owl:DatatypeProperty .
+```
+https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Named_Individuals
+
+
 https://lists.w3.org/Archives/Public/public-data-shapes-wg/2014Dec/0274.html
 ```ttl
 ex:two rdf:type xsd:Integer .
