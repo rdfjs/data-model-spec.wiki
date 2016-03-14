@@ -58,3 +58,7 @@ https://www.w3.org/TR/rdf-schema/#ch_value
        <http://www.example.org/terms/units> <http://www.example.org/units/kilograms>
        ] .
 ```
+
+#### other programming languages
+
+* https://github.com/RDFLib/rdflib/blob/master/examples/smushing.py
