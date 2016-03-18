@@ -81,6 +81,22 @@ https://github.com/ruby-rdf/rdf/blob/develop/lib/rdf/model/literal.rb#L177-L183
 at the same time @gkellogg +1 using NamedNode https://gitter.im/rdfjs/Representation-Task-Force?at=56e5ecd06fde057c26866591
 
 ### python
+https://rdflib.readthedocs.org/en/stable/apidocs/rdflib.html#module-rdflib.term
+
+* rdflib.term.URIRef
+* rdflib.term.BNode
+* rdflib.term.Literal ( .value )
+
+uses value as parameter name for parent clas rdflib.term.Identifier
+* https://rdflib.readthedocs.org/en/stable/apidocs/rdflib.html#rdflib.term.Identifier.__new__
+
+__hash__
+* https://rdflib.readthedocs.org/en/stable/apidocs/rdflib.html#rdflib.term.Identifier.__hash__
+
+__str__
+* https://rdflib.readthedocs.org/en/stable/apidocs/rdflib.html#rdflib.term.URIRef.__str__
+* https://rdflib.readthedocs.org/en/stable/apidocs/rdflib.html#rdflib.term.BNode.__str__
+* https://rdflib.readthedocs.org/en/stable/apidocs/rdflib.html#rdflib.term.Literal.__str__
 
 ## See also
 
