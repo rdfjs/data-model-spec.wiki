@@ -32,6 +32,56 @@ that’s how i think of these things
  * Resource(id=IRI)r.getObjects(predicate=IRI) == [Resource(id=BNodeID)]
 &mdash; https://etherpad.wikimedia.org/p/rdfjs
 
+## Other languages
+
+### ruby
+http://www.rubydoc.info/github/ruby-rdf/rdf/master/frames#RDF_Object_Model
+
+RDF:URI & RDF:IRI as alias (.value)
+https://github.com/ruby-rdf/rdf/blob/develop/lib/rdf/model/uri.rb#L808-L819
+```rb
+    ##
+    # lexical representation of URI, either absolute or relative
+    # @return [String] 
+    def value
+      @value ||= [
+        ("#{scheme}:" if absolute?),
+        ("//#{authority}" if authority),
+        path,
+        ("?#{query}" if query),
+        ("##{fragment}" if fragment)
+      ].compact.join("")
+    end
+```
+RDF:Node for blank node (.id and no .value)
+https://github.com/ruby-rdf/rdf/blob/develop/lib/rdf/model/node.rb#L78-L86
+```rb
+    # @return [String]
+    attr_accessor :id
+
+    ##
+    # @param  [#to_s] id
+    def initialize(id = nil)
+      id = nil if id.to_s.empty?
+      @id = (id || "g#{__id__.to_i.abs}").to_s
+    end
+```
+RDF:Literal (.value)
+https://github.com/ruby-rdf/rdf/blob/develop/lib/rdf/model/literal.rb#L177-L183
+```rb
+    ##
+    # Returns the value as a string.
+    #
+    # @return [String]
+    def value
+      @string || to_s
+    end
+```
+
+at the same time @gkellogg +1 using NamedNode https://gitter.im/rdfjs/Representation-Task-Force?at=56e5ecd06fde057c26866591
+
+### python
+
 ## See also
 
 https://www.w3.org/TR/2012/REC-owl2-primer-20121211/#Entity_Declarations
