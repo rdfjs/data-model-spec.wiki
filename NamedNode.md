@@ -1,4 +1,5 @@
 See
+* https://github.com/rdfjs/representation-task-force/issues/50
 * https://github.com/rdfjs/representation-task-force/wiki/Meeting-2016-03-11
 * https://github.com/rdfjs/representation-task-force/wiki/Meeting-2016-03-18
 * https://lists.w3.org/Archives/Public/public-rdfjs/2015Dec/0003.html - typing named nodes/blank nodes/literals
@@ -12,6 +13,7 @@ See
 - somehow similar naming - owl:NamedIndividual
 - if cases exist where a node has one or more IRIs and a value naming it IRI doesn't make sense - aka. smusing (merging) nodes
 - if daft changes to use .iri instad of .value IRI.iri looks awkward
+- if draft allows non IRI values for IRI, NamedNode can cause less confusion
 
 > #### Cons
 - Previous vote decided to go with IRI, so this would be a change/reversal
