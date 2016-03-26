@@ -80,3 +80,5 @@ blank nodes could be identified by multiple labels (some of which could be named
 Therefore, what we call `BlankNode` is actually a blank node label,
 because we only refer to _one_ of the identifiers, not just a single one.
 I'm not arguing to change the name, just that we should be aware of this.
+Because saying that the thing should be called `NamedNode` in analogy to `BlankNode`
+is a fallacy if `BlankNode` itself is a misnomer, which I believe it actually is.
