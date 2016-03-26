@@ -36,9 +36,9 @@ Guiding: example
 dbpedia:Barack_Obama owl:sameAs wikidata:Q76.
 ```
 
-### Conjecture 1: there exists a one-to-many relationship from IRI to named node
+### Conjecture 1: there exists a one-to-many relationship from named node to IRI
 
-In the above, `dbpedia:Barack_Obama` is an IRI.
+In the above triple, `dbpedia:Barack_Obama` is an IRI.
 The _named node_ is the thing this IRI points to.
 Similarly, `wikidata:Q76` is an IRI.
 The _named node_ is the thing this IRI points to.
@@ -47,12 +47,12 @@ In fact, both named nodes are the same thing;
 they both represent the entity Barack Obama,
 which happens to be identified with different IRIs here.
 
-Hence, there is a one-to-many relationship from IRI to named node.
+Hence, there is a one-to-many relationship from named node to IRI.
 
 ### Conjecture 2: what we _want_ to refer to are IRIs, not the named nodes
 In the implementation model we propose,
 **the "thing" that can be a subject, predicate, or object of a triple
-has a one-to-one relation to an IRI**.
+has a one-to-one relation to IRI**.
 
 Therefore, it is not possible that our "thing" is a named node,
 because if it were, it would have a one-to-many relation to IRI.
