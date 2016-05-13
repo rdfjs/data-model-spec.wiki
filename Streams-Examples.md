@@ -25,3 +25,10 @@ Parse triples from file triples.nt and forward only the triples matching the sp 
     })
 
     graph.import(stream)
+
+Write triples to triples.nt file
+
+    var serializer = new N3Serializer(fs.createWriteStream('triples.nt'))
+    var graph = new Graph(/* quads .... */)
+
+    serializer.import(graph.match())
