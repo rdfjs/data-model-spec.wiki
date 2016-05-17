@@ -1,6 +1,6 @@
-Parse triples from file triples.nt and forward them to the graph.
+Parse triples from file card.ttl and forward them to the graph.
 
-    var parser = new N3Parser(fs.createReadStream('triples.nt'))
+    var parser = new TurtleParser(fs.createReadStream('card.ttl'))
     var graph = new Graph()
 
     var stream = parser.match()
@@ -11,9 +11,9 @@ Parse triples from file triples.nt and forward them to the graph.
 
     graph.import(stream)
 
-Parse triples from file triples.nt and forward only the triples matching the sp pattern to the graph.
+Parse triples from file card.ttl and forward only the triples matching the `s p ` pattern to the graph.
 
-    var parser = new N3Parser(fs.createReadStream('triples.nt'))
+    var parser = new TurtleParser(fs.createReadStream('card.ttl'))
     var graph = new Graph()
 
     var stream = parser.match(
@@ -26,9 +26,9 @@ Parse triples from file triples.nt and forward only the triples matching the sp 
 
     graph.import(stream)
 
-Write triples to triples.nt file
+Write triples to card.ttl file
 
-    var serializer = new N3Serializer(fs.createWriteStream('triples.nt'))
+    var serializer = new TurtleSerializer(fs.createWriteStream('card.ttl'))
     var graph = new Graph(/* quads .... */)
 
     serializer.import(graph.match())
