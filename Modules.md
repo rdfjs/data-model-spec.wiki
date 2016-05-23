@@ -6,3 +6,5 @@ A list of modules which implement the RDFJS Interfaces specification:
 * [rdf-source](https://github.com/bergos/rdf-source): Abstract RDFJS Source Interface implementation
 * [rdf-parser-jsonld](https://github.com/bergos/rdf-parser-jsonld): RDFJS Source Interface wrapper for jsonld.js
 * [rdf-serializer-ntriples](https://github.com/bergos/rdf-serializer-ntriples): N-Triples serializer that implements the RDFJS Sink Interface
+* [rdf-normalize](https://github.com/bergos/rdf-normalize) RDF graph normalization
+* [rdf-ext](https://github.com/bergos/rdf-ext) RDF library for NodeJS and the Browsers
