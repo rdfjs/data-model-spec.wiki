@@ -1,4 +1,6 @@
-A list of modules which implement the RDFJS Interfaces specification:
+A list of modules which already implement the RDFJS specification or will implement it in the future:
+
+## done
 
 * [rdf-examples](https://github.com/rdf-ext/rdf-examples/tree/v1): Different examples using modules which implement RDFJS Interfaces
 * [rdf-data-model](https://github.com/rdf-ext/rdf-data-model/tree/v1): A basic implementation of the RDFJS Data Model
@@ -8,3 +10,7 @@ A list of modules which implement the RDFJS Interfaces specification:
 * [rdf-serializer-ntriples](https://github.com/rdf-ext/rdf-serializer-ntriples/tree/v1): N-Triples serializer that implements the RDFJS Sink Interface
 * [rdf-normalize](https://github.com/rdf-ext/rdf-normalize/tree/v1): RDF graph normalization
 * [rdf-ext](https://github.com/rdf-ext/rdf-ext/tree/v1): RDF library for NodeJS and the Browsers
+
+## in progress
+
+## planned
