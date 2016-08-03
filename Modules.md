@@ -14,7 +14,9 @@ A list of modules which already implement the RDFJS specification or will implem
 ## in progress
 
 * [rdf-ext](https://github.com/rdf-ext/rdf-ext/tree/v1): RDF library for NodeJS and the Browsers
- * [issue](https://github.com/rdf-ext/discussions/issues/23)
+ * [tracking issue](https://github.com/rdf-ext/discussions/issues/23)
+* [rdflib.js](https://github.com/linkeddata/rdflib.js/) Javascript RDF library for browsers and NodeJS
+ * [tracking issue](https://github.com/linkeddata/rdflib.js/issues/137)
 
 ## planned
 
@@ -22,4 +24,3 @@ A list of modules which already implement the RDFJS specification or will implem
 * [jsonld.js](https://github.com/digitalbazaar/jsonld.js) The JSON-LD library
 * [SimpleRDF](https://github.com/simplerdf/simplerdf) The future simplest RDF library ever
  * We will work on it when more parsers and serializers are available
-* [rdflib.js](https://github.com/linkeddata/rdflib.js/) Javascript RDF library for browsers and Node.js
