@@ -24,3 +24,4 @@ A list of modules which already implement the RDFJS specification or will implem
 * [jsonld.js](https://github.com/digitalbazaar/jsonld.js) The JSON-LD library
 * [SimpleRDF](https://github.com/simplerdf/simplerdf) The future simplest RDF library ever
  * We will work on it when more parsers and serializers are available
+* [LDTR](https://github.com/niklasl/ldtr) Transcribing various RDF syntaxes directly to JSON-LD
