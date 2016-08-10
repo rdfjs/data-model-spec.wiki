@@ -17,6 +17,7 @@ A list of modules which already implement the RDFJS specification or will implem
  * [tracking issue](https://github.com/rdf-ext/discussions/issues/23)
 * [rdflib.js](https://github.com/linkeddata/rdflib.js/) Javascript RDF library (parsers, serializers, web fetcher, in-memory store) for browsers and NodeJS
  * [tracking issue](https://github.com/linkeddata/rdflib.js/issues/137)
+* [graphy.js](https://github.com/blake-regalia/graphy.js): Asynchronous, streaming RDF deserializer (currently supports Turtle/TriG/N-Triples/N-Quads)
 
 ## planned
 
