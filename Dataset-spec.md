@@ -4,7 +4,7 @@ During a discussion of the Stream `.match()` method being asynchronous, the ques
 ## Dataset API
 As currently implemented in [rdf-ext's SimpleDataset](https://github.com/rdf-ext/rdf-dataset-simple), which is itself based on on the [v0.3.x Graph API](https://github.com/rdf-ext/documentation/wiki/API-0.3.x#graphoptional-arraygraph-other).
 
-**Important:** Unlike Arrays, RDF Datasets are un-ordered (and cannot be accessed using `[]` notation).
+**Important:** Unlike Arrays, RDF Datasets are un-ordered (and quads within them cannot be accessed using `[]` notation).
 
 ### Properties
 
