@@ -4,5 +4,5 @@ During a discussion of the Stream `.match()` method being asynchronous, the ques
 ## DataSet
 
 See also:
-* [rdf-ext's SimpleDataset](https://github.com/rdf-ext/rdf-ext/blob/v1/lib/simple-dataset.js),
+* [rdf-ext's SimpleDataset](https://github.com/rdf-ext/rdf-dataset-simple),
 * which is itself based on on the [v0.3.x Graph API](https://github.com/rdf-ext/documentation/wiki/API-0.3.x#graphoptional-arraygraph-other)
