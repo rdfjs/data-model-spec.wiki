@@ -4,7 +4,10 @@ During a discussion of the Stream `.match()` method being asynchronous, the ques
 ## Dataset API
 As currently implemented in [rdf-ext's SimpleDataset](https://github.com/rdf-ext/rdf-dataset-simple), which is itself based on on the [v0.3.x Graph API](https://github.com/rdf-ext/documentation/wiki/API-0.3.x#graphoptional-arraygraph-other).
 
-**Important:** Unlike Arrays, RDF Datasets are un-ordered (and quads within them cannot be accessed using `[]` notation).
+**Important:** Unlike Arrays, RDF Datasets have the following properties:
+
+* they are un-ordered (and quads within them cannot be accessed using `[]` notation)
+* like Sets, they are unique (duplicate identical quads are not allowed)
 
 ### Properties
 
@@ -35,7 +38,7 @@ These methods have the same semantics as corresponding methods on an `Array` ins
 - `Dataset map (Function callback)`
   returns a new dataset with the results of calling a provided function on every quad in this dataset
 
-- `Dataset some (Function callback)`
+- `Boolean some (Function callback)`
   tests whether some quad in the dataset passes the test implemented by the provided function
 
 #### Set-like operations API
