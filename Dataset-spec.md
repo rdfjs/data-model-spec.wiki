@@ -44,7 +44,7 @@ These methods deal with (un-ordered) set operations such as set union, intersect
 - `Dataset add (Quad quad)`
   adds a given quad to the dataset, returns itself (this dataset)
 
-- `Dataset addAll (Array<Quad> quads)`
+- `Dataset addAll (Array<Quad>|Dataset quads)`
   adds all given quads to the dataset, returns itself (this dataset)
 
 - `Dataset difference (Dataset other)`
@@ -53,7 +53,7 @@ These methods deal with (un-ordered) set operations such as set union, intersect
 - `Dataset intersection (Dataset other)`
   returns a set intersection of this dataset and the given one
 
-- `Dataset merge (Dataset other)`
+- `Dataset merge (Array<Quad>|Dataset other)`
   returns a set union operation, a new dataset comprised of this dataset merged with all of the quads in the given dataset. (Similar semantics to `Array.concat()`, except that Dataset is of course un-ordered.)
 
 #### Misc RDF Dataset API
