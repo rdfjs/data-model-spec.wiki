@@ -78,7 +78,10 @@ These methods deal with (un-ordered) set operations such as set union, intersect
 - `Array toArray ()`
   returns an array containing all the quads in this dataset
 
-- `? toCanonical ()`
+- `String toCanonical ()`
+  returns the results of a `normalize()` operation on the quads of this dataset as canonical [N-Triples](https://www.w3.org/TR/n-triples/#canonical-ntriples) string
+
+- `Array<Quad> toCanonicalArray ()`
   returns the results of a `normalize()` operation on the quads of this dataset
 
 - `Stream toStream ()`
