@@ -13,4 +13,21 @@ See also:
 
 ### Methods
 
-- `Dataset add(Quad quad)` adds a given quad to the dataset, returns itself.
+- `Dataset add(Quad quad)`
+  adds a given quad to the dataset, returns itself.
+
+- `Dataset addAll(Array<Quad> quads)`
+  adds all given quads to the dataset, returns itself.
+
+- `Dataset clone()`
+  returns a copy of this dataset (and all its quads)
+
+- `Dataset difference(Dataset other)`
+  returns a set difference of this dataset and the given one.
+
+- `Boolean equals(Dataset other)`
+  returns `true` if this dataset contains the same quads as the given one.
+
+- `Boolean every(Function callback)`
+  tests whether all elements in the dataset pass the test implemented by the provided function. (Similar to `Array.every()`)
+
