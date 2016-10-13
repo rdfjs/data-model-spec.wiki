@@ -26,3 +26,5 @@ A list of modules which already implement the RDFJS specification or will implem
 * [SimpleRDF](https://github.com/simplerdf/simplerdf) The future simplest RDF library ever
  * We will work on it when more parsers and serializers are available
 * [LDTR](https://github.com/niklasl/ldtr) Transcribing various RDF syntaxes directly to JSON-LD
+
+# High Level
