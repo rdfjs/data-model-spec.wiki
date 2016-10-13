@@ -37,7 +37,7 @@ A list of modules which already implement the RDFJS specification or will implem
 | N-Triples | [N3.js](), [graphy.js](), [rdflib.js]() | [N3.js](), [rdflib.js](), [rdf-ext]()|
 | Trig | [N3.js](), [graphy.js]() | [N3.js]() |
 | N-Quads | [N3.js](), [graphy.js]() | [N3.js]()|
-| JSON-LD | [jsonld.js](), [green-turtle]()| [jsonld.js]()|
+| JSON-LD | [jsonld.js](), [green-turtle]()| [jsonld.js](), [rdf-ext]()|
 | RDFa | [green-turtle]()| |
 | SPARQL | [SPARQL.js](), [rdfstore-js]() | |
 | N3 | [N3.js](), [rdflib.js]() | [N3.js]() |
