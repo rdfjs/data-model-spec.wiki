@@ -6,7 +6,7 @@ A list of modules which already implement the RDFJS specification or will implem
 * [rdf-data-model](https://github.com/rdf-ext/rdf-data-model/tree/v1): A basic implementation of the RDFJS Data Model
 * [rdf-filter-stream](https://github.com/rdf-ext/rdf-filter-stream/tree/v1): Filters a RDFJS Stream using a filter callback or quad pattern
 * [rdf-source](https://github.com/rdf-ext/rdf-source/tree/v1): Abstract RDFJS Source Interface implementation
-* [rdf-parser-jsonld](https://github.com/rdf-ext/rdf-parser-jsonld/tree/v1): RDFJS Source Interface wrapper for jsonld.js
+* [rdf-parser-jsonld](https://github.com/rdf-ext/rdf-parser-jsonld/tree/develop): RDFJS Source Interface wrapper for jsonld.js
 * [rdf-serializer-ntriples](https://github.com/rdf-ext/rdf-serializer-ntriples/tree/v1): N-Triples serializer that implements the RDFJS Sink Interface
 * [rdf-normalize](https://github.com/rdf-ext/rdf-normalize/tree/v1): RDF graph normalization
 
