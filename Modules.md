@@ -34,10 +34,10 @@ A list of modules which already implement the RDFJS specification or will implem
 
 |           | Parsers | Serializers |
 |-----------|----------|-------------|
-| Turtle | [N3.js](), [graphy.js](), [rdflib.js](), [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/TurtleParser.js)| [N3.js](), [rdflib.js]() |
-| N-Triples | [N3.js](), [graphy.js](), [rdflib.js]() | [N3.js](), [rdflib.js](), [rdf-ext](https://github.com/rdf-ext/rdf-serializer-ntriples/tree/develop)|
-| Trig | [N3.js](), [graphy.js]() | [N3.js]() |
-| N-Quads | [N3.js](), [graphy.js]() | [N3.js]()|
+| Turtle | [N3.js](), [graphy.js](https://github.com/blake-regalia/graphy.js#parsing), [rdflib.js](), [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/TurtleParser.js)| [N3.js](), [rdflib.js]() |
+| N-Triples | [N3.js](), [graphy.js](https://github.com/blake-regalia/graphy.js#parsing), [rdflib.js]() | [N3.js](), [rdflib.js](), [rdf-ext](https://github.com/rdf-ext/rdf-serializer-ntriples/tree/develop)|
+| Trig | [N3.js](), [graphy.js](https://github.com/blake-regalia/graphy.js#parsing) | [N3.js]() |
+| N-Quads | [N3.js](), [graphy.js](https://github.com/blake-regalia/graphy.js#parsing) | [N3.js]()|
 | JSON-LD | [jsonld.js](), [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/JSONLDProcessor.js)| [jsonld.js](), [rdf-ext](https://github.com/rdf-ext/rdf-serializer-jsonld)|
 | RDFa | [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/RDFaProcessor.js), [rdflib.js](https://github.com/linkeddata/rdflib.js/blob/master/src/rdfaparser.js)| |
 | RDF/XML | [rdflib.js](https://github.com/linkeddata/rdflib.js/blob/master/src/rdfxmlparser.js) | [rdflib.js](https://github.com/linkeddata/rdflib.js/blob/master/src/serializer.js) |
