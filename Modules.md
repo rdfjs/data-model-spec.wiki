@@ -28,3 +28,17 @@ A list of modules which already implement the RDFJS specification or will implem
 * [LDTR](https://github.com/niklasl/ldtr) Transcribing various RDF syntaxes directly to JSON-LD
 
 # High Level
+
+# Parsers & Serializers
+
+|           | Parsers | Serializers |
+|-----------|----------|-------------|
+| Turtle | [N3.js](), [graphy.js](), [rdflib.js](), [green-turtle]()| [N3.js](), [rdflib.js]() |
+| N-Triples | [N3.js](), [graphy.js](), [rdflib.js]() | [N3.js](), [rdflib.js](), [rdf-ext]()|
+| Trig | [N3.js](), [graphy.js]() | [N3.js]() |
+| N-Quads | [N3.js](), [graphy.js]() | [N3.js]()|
+| JSON-LD | [jsonld.js](), [green-turtle]()| [jsonld.js]()|
+| RDFa | [green-turtle]()| |
+| SPARQL | [SPARQL.js](), [rdfstore-js]() | |
+| N3 | [N3.js](), [rdflib.js]() | [N3.js]() |
+| Microdata | [green-turtle]()| |
