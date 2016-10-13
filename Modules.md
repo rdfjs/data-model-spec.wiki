@@ -33,12 +33,13 @@ A list of modules which already implement the RDFJS specification or will implem
 
 |           | Parsers | Serializers |
 |-----------|----------|-------------|
-| Turtle | [N3.js](), [graphy.js](), [rdflib.js](), [green-turtle]()| [N3.js](), [rdflib.js]() |
+| Turtle | [N3.js](), [graphy.js](), [rdflib.js](), [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/TurtleParser.js)| [N3.js](), [rdflib.js]() |
 | N-Triples | [N3.js](), [graphy.js](), [rdflib.js]() | [N3.js](), [rdflib.js](), [rdf-ext]()|
 | Trig | [N3.js](), [graphy.js]() | [N3.js]() |
 | N-Quads | [N3.js](), [graphy.js]() | [N3.js]()|
-| JSON-LD | [jsonld.js](), [green-turtle]()| [jsonld.js](), [rdf-ext]()|
-| RDFa | [green-turtle]()| |
+| JSON-LD | [jsonld.js](), [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/JSONLDProcessor.js)| [jsonld.js](), [rdf-ext]()|
+| RDFa | [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/RDFaProcessor.js), [rdflib.js](https://github.com/linkeddata/rdflib.js/blob/master/src/rdfaparser.js)| |
+| RDF/XML | [rdflib.js](https://github.com/linkeddata/rdflib.js/blob/master/src/rdfxmlparser.js) | |
 | SPARQL | [SPARQL.js](), [rdfstore-js]() | |
-| N3 | [N3.js](), [rdflib.js]() | [N3.js]() |
-| Microdata | [green-turtle]()| |
+| N3 | [N3.js](), [rdflib.js](https://github.com/linkeddata/rdflib.js/blob/master/src/n3parser.js) | [N3.js]() |
+| Microdata | [green-turtle](https://github.com/alexmilowski/green-turtle/blob/master/src/Microdata.js)| |
