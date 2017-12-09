@@ -93,3 +93,17 @@ These methods deal with (un-ordered) set operations such as set union, intersect
 
 - Is it worth doing a `.delete(quad)` method, a Set-compatible alias to `.remove()`?
 - Is it worth doing a `.has(quad)` method, a Set-compatible alias to `.inclues()`?
+
+### Essential methods from rdflib.js for practical use
+
+By returning terms instead of statements, these save huge amounts of user code compares with using match()
+
+- any(s, p, o, g)   where one of s, p and o is null, and g is or is not null - returns matching the wildcard or null if no  match
+- the(s, p, o, g)   where one of s, p and o is null, and g is or is not null - returns matching the wildcard or exception if no match
+- each(s, p, o, g)  Like any but returns array of matched nodes
+- anyValue(s, p, o, g)   where one of s, p and o is null, and g is or is not null - returns the value of the term matching the wildcard or null if no  match
+
+eg
+```
+  let friendNames = ds.each(me, foaf('knows')).map(friend => ds.anyValue(friend, foaf('name')))
+```
