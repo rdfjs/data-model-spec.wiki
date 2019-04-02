@@ -1,3 +1,5 @@
+Obsolete; latest version at https://rdf.js.org/dataset-spec/
+
 ##### Context
 During a discussion of the Stream `.match()` method being asynchronous, the question came up about what to do with synchronous querying use cases (such as filter/matching using an in-memory store). @bergos suggested that this is what Datasets were intended for, and that we should create a Wiki page to document a potential spec and gauge community interest.
 
