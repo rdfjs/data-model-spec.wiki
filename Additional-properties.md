@@ -9,6 +9,7 @@ If you use addition properties, please add them!
 
 ## Named Node
 | property | description | used by |
+| --- | --- | --- |
 | id() | The string which is the right of the hash, or null | rdflib.js |
 
 ## Triple/Quad
